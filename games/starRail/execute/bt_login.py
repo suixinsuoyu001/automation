@@ -83,7 +83,7 @@ def logins():
             登录(zh)
             # 邮件领取()
             # 巡星之礼领取()
-            兑换码()
+            # 兑换码()
             if c.is_focus():
                 c.control.activate()
             # 每次登录前再次屏蔽输入法，避免被系统重新关联
@@ -109,6 +109,6 @@ zhs = [
 ]
 
 if __name__ == '__main__':
-    # logins()
-    login_one(8)
+    logins()
+    # login_one(3)
 

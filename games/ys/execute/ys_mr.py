@@ -19,7 +19,7 @@ def run():
     # 把原神的单实例启动器拉起两个，弹「Multiple games are detected」。
     c.focus_or_start_game()
     c.check_start()
-    每日(0, 9)
+    每日(0, 10)
     每日(1, 9)
     # 每日(2, 6)
     # 每日(3, 5)

@@ -99,7 +99,7 @@ class match():
                     return name
 
     def waits_limit(self,names,t = 3, num=None):
-        log(f'waits:{names} 开始捕获')
+        log(f'waits:{names} 开始捕获',level=2)
         if num is None:
             num = self.num
         start_time = time.time()

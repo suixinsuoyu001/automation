@@ -436,6 +436,7 @@ def 剧情():
                 c.wait_click_limit(c.waits_speed(['确认','对话标识1', '对话标识3', '对话标识2']),0.1)
             else:
                 c.click_point(get_position([2090,78]))
+                c.click_point(get_position([1942,78]))
                 time.sleep(0.3)
 
         if res in click_list:
@@ -486,7 +487,8 @@ if __name__ == '__main__':
     c.save_pic_loc(r'队伍5',0.85)
     log('执行开始')
     c.check_start()
-
+    login_wait = c.waits(['Enter', '登出', '登录其他账号'])
+    print(login_wait)
     # 无名勋礼()
     # 委托领取()
     # 行迹('虚无2')
